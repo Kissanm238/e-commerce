@@ -1,0 +1,241 @@
+.checkout-page {
+  padding-top: 30px;
+}
+
+.checkout-layout {
+  display: grid;
+  grid-template-columns: 2fr 1fr;
+  gap: 32px;
+  align-items: start;
+}
+
+.checkout-form-panel h3 {
+  font-size: 1.15rem;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  border-bottom: 1px solid var(--border-color);
+  padding-bottom: 10px;
+  margin-bottom: 20px;
+}
+
+.form-grid-3 {
+  display: grid;
+  grid-template-columns: 2fr 1fr 1fr;
+  gap: 16px;
+}
+
+/* --- PAYMENT CHOICE BUTTONS --- */
+.payment-options {
+  display: flex;
+  gap: 16px;
+  margin-bottom: 20px;
+}
+
+.payment-option {
+  flex: 1;
+  height: 56px;
+  background-color: var(--bg-main);
+  border: 1px solid var(--border-color);
+  border-radius: var(--radius-md);
+  font-weight: 600;
+  transition: all var(--transition-fast);
+  cursor: pointer;
+  gap: 10px;
+}
+
+.payment-option:hover {
+  border-color: var(--theme-red);
+}
+
+.payment-selected {
+  border-color: var(--theme-red);
+  background-color: rgba(0, 229, 255, 0.04);
+  box-shadow: 0 0 10px rgba(0, 229, 255, 0.1);
+  color: var(--theme-red);
+}
+
+.paypal-text {
+  font-weight: 800;
+  font-style: italic;
+  font-size: 1.1rem;
+}
+
+.option-icon {
+  font-size: 1.25rem;
+}
+
+/* --- CHECKOUT REVIEW SUMMARY --- */
+.checkout-summary-panel {
+  position: sticky;
+  top: 100px;
+}
+
+.checkout-items-list {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  margin-bottom: 20px;
+  border-bottom: 1px solid var(--border-color);
+  padding-bottom: 16px;
+  max-height: 200px;
+  overflow-y: auto;
+}
+
+.checkout-item-row {
+  font-size: 0.88rem;
+}
+
+.checkout-item-row .item-name {
+  color: var(--text-main);
+  font-weight: 500;
+}
+
+.checkout-item-row .item-qty {
+  margin-left: 8px;
+  font-weight: 700;
+}
+
+.checkout-error-banner {
+  background-color: rgba(255, 70, 85, 0.08);
+  border: 1px solid var(--danger);
+  color: var(--danger);
+  padding: 12px 20px;
+  border-radius: var(--radius-md);
+  margin-bottom: 24px;
+  font-size: 0.92rem;
+  font-weight: 600;
+}
+
+/* --- UNAUTHENTICATED BLOCK --- */
+.checkout-unauth-card {
+  padding: 50px 30px;
+  max-width: 500px;
+  gap: 16px;
+}
+
+.unauth-icon {
+  font-size: 3.5rem;
+  margin-bottom: 8px;
+  filter: drop-shadow(0 0 8px rgba(0, 229, 255, 0.25));
+}
+
+/* --- DIGITAL INVOICE CARD --- */
+.invoice-card {
+  max-width: 650px;
+  width: 100%;
+  padding: 40px;
+}
+
+.invoice-header {
+  margin-bottom: 30px;
+  border-bottom: 1px dashed var(--border-color);
+  padding-bottom: 24px;
+}
+
+.success-icon {
+  font-size: 3.8rem;
+  margin-bottom: 16px;
+  filter: drop-shadow(0 0 8px rgba(16, 185, 129, 0.3));
+}
+
+.invoice-id {
+  font-size: 1.05rem;
+  margin: 6px 0;
+  font-weight: 500;
+}
+
+.invoice-date {
+  font-size: 0.85rem;
+  color: var(--text-muted);
+}
+
+.invoice-body h3 {
+  font-size: 1.1rem;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  color: var(--text-muted);
+  margin-bottom: 16px;
+}
+
+.invoice-items {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  border-bottom: 1px solid var(--border-color);
+  padding-bottom: 20px;
+  margin-bottom: 20px;
+}
+
+.invoice-item-row {
+  font-size: 0.95rem;
+  font-weight: 500;
+}
+
+.invoice-totals {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  border-bottom: 1px solid var(--border-color);
+  padding-bottom: 20px;
+  margin-bottom: 24px;
+}
+
+.invoice-totals div {
+  font-size: 0.92rem;
+  color: var(--text-muted);
+}
+
+.invoice-final-row {
+  border-top: 1px solid rgba(255,255,255,0.03);
+  padding-top: 12px;
+  font-size: 1.25rem !important;
+  font-weight: 800;
+  color: var(--text-main) !important;
+}
+
+.invoice-shipping-summary {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 24px;
+  margin-bottom: 30px;
+  background-color: rgba(255, 255, 255, 0.01);
+  border: 1px solid var(--border-color);
+  padding: 20px;
+  border-radius: var(--radius-md);
+}
+
+.summary-section h4 {
+  font-size: 0.85rem;
+  text-transform: uppercase;
+  color: var(--theme-red);
+  margin-bottom: 8px;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.summary-section p {
+  font-size: 0.88rem;
+  line-height: 1.5;
+  color: var(--text-main);
+}
+
+.invoice-footer {
+  border-top: 1px dashed var(--border-color);
+  padding-top: 30px;
+}
+
+@media (max-width: 768px) {
+  .checkout-layout {
+    grid-template-columns: 1fr;
+  }
+  .form-grid-3 {
+    grid-template-columns: 1fr;
+  }
+  .invoice-shipping-summary {
+    grid-template-columns: 1fr;
+  }
+  .payment-options {
+    flex-direction: column;
+  }
+}

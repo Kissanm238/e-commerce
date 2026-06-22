@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 500" width="100%" height="100%">
+  <!-- Outer Broken Ring - Top (Red) -->
+  <path d="M 140 235 A 170 170 0 0 1 370 170" fill="none" stroke="#ef4444" stroke-width="26" stroke-linecap="round" />
+  <path d="M 175 221 A 136 136 0 0 1 346 190" fill="none" stroke="#ef4444" stroke-width="12" stroke-linecap="round" />
+  
+  <!-- Outer Broken Ring - Bottom (Dark) -->
+  <path d="M 370 320 A 170 170 0 0 1 146 320" fill="none" stroke="#1e293b" stroke-width="26" stroke-linecap="round" />
+  <path d="M 346 310 A 136 136 0 0 1 175 310" fill="none" stroke="#ef4444" stroke-width="12" stroke-linecap="round" />
+  
+  <!-- Sneaker Silhouette Overlay -->
+  <!-- Dark Sole & Main Body -->
+  <path d="M 80 268 
+           C 80 250, 110 250, 150 240 
+           C 200 228, 250 200, 280 170
+           C 290 160, 310 180, 330 200
+           C 350 220, 380 210, 400 160
+           C 405 170, 410 200, 410 220
+           C 410 270, 415 272, 410 272
+           L 100 272 
+           Z" fill="#1e293b" />
+           
+  <!-- Red Heel Collar Overlay Accent -->
+  <path d="M 280 206
+           C 300 220, 320 225, 340 200
+           C 350 220, 380 210, 400 160
+           C 403 170, 406 200, 406 220
+           C 390 230, 330 245, 280 206" fill="#ef4444" />
+           
+  <!-- Sole Bottom White Cut & Lift -->
+  <path d="M 75 272
+           C 85 292, 140 312, 250 312
+           C 340 312, 410 302, 420 279
+           L 420 267
+           C 410 287, 340 297, 250 297
+           C 140 297, 85 282, 75 272 Z" fill="#1e293b" />
+
+  <!-- Laces (White lines on instep) -->
+  <path d="M 205 220 L 220 210
+           M 215 228 L 230 218
+           M 225 236 L 240 226" stroke="#ffffff" stroke-width="5" stroke-linecap="round" />
+</svg>

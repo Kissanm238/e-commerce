@@ -1,0 +1,201 @@
+.hero-section {
+  position: relative;
+  height: 600px;
+  background-image: linear-gradient(rgba(0, 0, 0, 0.55), rgba(255, 255, 255, 0.95)), url('https://images.unsplash.com/photo-1460353581641-37baddab0fa2?auto=format&fit=crop&q=80&w=1600');
+  background-size: cover;
+  background-position: center;
+  display: flex;
+  align-items: center;
+  margin-top: -80px; /* Pull header under transparent navbar */
+  overflow: hidden;
+}
+
+.hero-overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: radial-gradient(circle at 20% 50%, rgba(239, 68, 68, 0.18) 0%, transparent 60%),
+              radial-gradient(circle at 80% 80%, rgba(153, 27, 27, 0.1) 0%, transparent 50%);
+  z-index: 1;
+}
+
+.hero-content {
+  position: relative;
+  z-index: 2;
+  max-width: 680px;
+}
+
+.hero-subtitle {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 0.82rem;
+  font-weight: 700;
+  color: var(--theme-red);
+  background: rgba(0, 229, 255, 0.08);
+  border: 1px solid rgba(0, 229, 255, 0.2);
+  padding: 6px 14px;
+  border-radius: 50px;
+  letter-spacing: 0.05em;
+  margin-bottom: 24px;
+}
+
+.hero-title {
+  font-size: 3.8rem;
+  font-weight: 900;
+  line-height: 1.1;
+  letter-spacing: -0.03em;
+  margin-bottom: 20px;
+}
+
+.hero-desc {
+  font-size: 1.15rem;
+  line-height: 1.6;
+  color: var(--text-muted);
+  margin-bottom: 36px;
+}
+
+.hero-actions {
+  display: flex;
+  gap: 16px;
+}
+
+.hero-btn-main {
+  padding: 14px 28px;
+  font-size: 1.05rem;
+}
+
+.hero-btn-sub {
+  padding: 14px 28px;
+  font-size: 1.05rem;
+  background-color: rgba(255, 255, 255, 0.03);
+}
+
+/* --- VALUE PROPOSITIONS --- */
+.features-section {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 24px;
+  margin-top: -60px; /* Pull features card stack up over the hero bottom */
+  position: relative;
+  z-index: 5;
+  margin-bottom: 70px;
+}
+
+.feature-item {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.feature-icon {
+  font-size: 1.8rem;
+  color: var(--theme-red);
+  filter: drop-shadow(0 0 5px rgba(239, 68, 68, 0.35));
+}
+
+.feature-item h3 {
+  font-size: 0.95rem;
+  font-weight: 700;
+  margin-bottom: 2px;
+}
+
+.feature-item p {
+  font-size: 0.82rem;
+}
+
+/* --- CATEGORIES SECTION --- */
+.categories-section {
+  margin-bottom: 70px;
+}
+
+.section-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+  margin-bottom: 30px;
+  border-bottom: 1px solid var(--border-color);
+  padding-bottom: 12px;
+}
+
+.view-all-link {
+  font-size: 0.92rem;
+  font-weight: 600;
+  color: var(--theme-red);
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  transition: gap var(--transition-fast);
+}
+
+.view-all-link:hover {
+  gap: 10px;
+}
+
+.categories-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 24px;
+}
+
+.category-card {
+  height: 200px;
+  background-size: cover;
+  background-position: center;
+  border-radius: var(--radius-md);
+  border: 1px solid var(--border-color);
+  display: flex;
+  align-items: flex-end;
+  padding: 24px;
+  transition: all var(--transition-normal);
+  overflow: hidden;
+}
+
+.category-card:hover {
+  transform: translateY(-4px);
+  border-color: var(--theme-red);
+  box-shadow: 0 10px 20px rgba(239, 68, 68, 0.08);
+}
+
+.category-info h3 {
+  font-size: 1.25rem;
+  font-weight: 700;
+  margin-bottom: 4px;
+}
+
+.category-info p {
+  font-size: 0.85rem;
+  color: var(--theme-red);
+}
+
+/* --- FEATURED PRODUCTS SECTION --- */
+.featured-section {
+  margin-bottom: 70px;
+}
+
+.pulse-red {
+  animation: pulse 2s infinite;
+}
+
+@keyframes pulse {
+  0% { transform: scale(1); opacity: 1; }
+  50% { transform: scale(1.1); opacity: 0.8; }
+  100% { transform: scale(1); opacity: 1; }
+}
+
+/* --- RESPONSIVE ADJUSTMENTS --- */
+@media (max-width: 968px) {
+  .hero-title { font-size: 3rem; }
+  .features-section { grid-template-columns: repeat(2, 1fr); margin-top: -40px; }
+  .categories-grid { grid-template-columns: repeat(2, 1fr); }
+}
+
+@media (max-width: 576px) {
+  .hero-section { height: 500px; }
+  .hero-title { font-size: 2.2rem; }
+  .hero-actions { flex-direction: column; }
+  .features-section { grid-template-columns: 1fr; margin-top: 0; }
+  .categories-grid { grid-template-columns: 1fr; }
+}

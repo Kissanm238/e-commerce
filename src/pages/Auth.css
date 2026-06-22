@@ -1,0 +1,108 @@
+.auth-card {
+  max-width: 450px;
+  width: 100%;
+  padding: 32px;
+}
+
+/* --- TAB SELECTORS --- */
+.auth-tabs {
+  background-color: var(--bg-main);
+  border: 1px solid var(--border-color);
+  border-radius: var(--radius-md);
+  margin-bottom: 24px;
+  padding: 4px;
+  display: flex;
+}
+
+.auth-tab {
+  flex: 1;
+  padding: 10px;
+  font-size: 0.9rem;
+  font-weight: 700;
+  text-align: center;
+  border-radius: 8px;
+  color: var(--text-muted);
+  transition: all var(--transition-fast);
+}
+
+.active-tab {
+  background-color: var(--bg-card);
+  color: var(--theme-red);
+  box-shadow: 0 4px 10px rgba(0,0,0,0.15);
+}
+
+.auth-header {
+  margin-bottom: 24px;
+}
+
+.auth-header h3 {
+  font-size: 1.4rem;
+  margin-bottom: 4px;
+}
+
+.auth-header p {
+  font-size: 0.85rem;
+}
+
+/* --- INPUTS WITH ICONS --- */
+.input-icon-wrapper {
+  position: relative;
+  display: flex;
+  align-items: center;
+}
+
+.input-field-icon {
+  position: absolute;
+  left: 14px;
+  color: var(--text-muted);
+  font-size: 0.9rem;
+}
+
+.padded-input {
+  padding-left: 42px;
+}
+
+.auth-submit-btn {
+  width: 100%;
+  margin-top: 10px;
+  height: 46px;
+}
+
+.auth-error-banner {
+  background-color: rgba(255, 70, 85, 0.08);
+  border: 1px solid var(--danger);
+  color: var(--danger);
+  padding: 10px 16px;
+  border-radius: var(--radius-sm);
+  margin-bottom: 20px;
+  font-size: 0.85rem;
+  font-weight: 600;
+}
+
+/* --- SEED DATA INFO BOX --- */
+.seeding-info-box {
+  margin-top: 24px;
+  background-color: rgba(239, 68, 68, 0.03);
+  border: 1px solid rgba(239, 68, 68, 0.15);
+  border-radius: var(--radius-md);
+  padding: 14px 18px;
+}
+
+.seeding-info-box h5 {
+  font-size: 0.82rem;
+  font-weight: 700;
+  color: var(--theme-red);
+  margin-bottom: 6px;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+.seeding-info-box p {
+  font-size: 0.78rem;
+  line-height: 1.5;
+  color: var(--text-muted);
+}
+
+.seeding-info-box strong {
+  color: var(--text-main);
+}
